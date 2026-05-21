@@ -1,0 +1,7 @@
+"check","passed","detail"
+"summary_rows",TRUE,"observed=900 expected=900"
+"aggregate_rows",TRUE,"observed=9 expected=9"
+"tune_grid_rows",TRUE,"observed=14700 expected=14700"
+"nll_no_logdet_identity",TRUE,"max_abs_diff=0.000e+00"
+"report_html_exists",TRUE,"exists=TRUE"
+"report_pdf_exists",TRUE,"exists=TRUE"

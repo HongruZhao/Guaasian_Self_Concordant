@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8' />
+  <title>Ultimate Percival 3-Method Summary</title>
+  <style>
+    body { font-family: Georgia, 'Times New Roman', serif; margin: 28px; color: #222; background: #f7f2ea; line-height: 1.45; }
+    main { max-width: 1320px; margin: 0 auto; }
+    .card { background: #fffdfa; border: 1px solid #d9cfbf; padding: 18px 20px; margin: 18px 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+    th, td { border: 1px solid #d8d1c4; padding: 7px 8px; text-align: left; vertical-align: top; }
+    th { background: #efe5d6; }
+    code { background: #efe8df; padding: 1px 4px; border-radius: 3px; }
+    img { max-width: 100%; border: 1px solid #d8d1c4; background: white; display: block; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Ultimate Percival: concise real-data summary</h1>
+  <div class='card'>
+    <p>This concise report keeps only the paper-facing summary table and the seed-<code>390640</code> paper figures.</p>
+    <p>Axis mapping verified from code: the x-axis is always <code>\lambda_\Omega</code>; the y-axis is <code>\lambda_\beta</code> for <code>MRCE</code> and <code>\lambda_\gamma</code> for <code>Legacy_PG</code> and <code>Aggressive_PG</code>.</p>
+  </div>
+  <section class='card'><h2>Summary Table</h2>
+<table><thead><tr><th>method</th><th>mean_validation_MSE_star..sd.</th><th>test.MSE..sd.</th><th>test.CMSE..sd.</th><th>elapsed.time..sec.</th></tr></thead><tbody><tr><td>MRCE</td><td>0.057189 (0.001722)</td><td>0.057271 (0.001710)</td><td>0.025568 (0.018721)</td><td>1319.051</td></tr><tr><td>Legacy_PG</td><td>0.057227 (0.001701)</td><td>0.057354 (0.001657)</td><td>0.020665 (0.001225)</td><td>4.115</td></tr><tr><td>Aggressive_PG</td><td>0.057227 (0.001701)</td><td>0.057354 (0.001657)</td><td>0.020665 (0.001225)</td><td>4.076</td></tr></tbody></table>
+  </section>
+  <section class='card'>
+    <h2>Validation MSE</h2>
+    <p>Seed <code>390640</code>. Left-to-right order is <code>MRCE</code>, <code>Legacy_PG</code>, <code>Aggressive_PG</code>. The right-side legend column stacks the MRCE red/white legend above the shared PG blue/white legend. The red marker identifies the selected validation-MSE model.</p>
+    <img src='ultimate_percival_3method_seed390640_validation_mse_row.png' alt='Seed 390640 validation MSE row plot' />
+  </section>
+  <section class='card'>
+    <h2>Fit elapsed time</h2>
+    <p>Seed <code>390640</code>. Left-to-right order is <code>MRCE</code>, <code>Legacy_PG</code>, <code>Aggressive_PG</code>. The right-side legend column stacks the MRCE red/white legend above the shared PG blue/white legend. No red markers are shown.</p>
+    <img src='ultimate_percival_3method_seed390640_fit_elapsed_time_row.png' alt='Seed 390640 fit elapsed time row plot' />
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html><head><meta charset='utf-8'>
+<title>Ultimate Percival: test CMSE histogram</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 28px; color: #222; }
+img { max-width: 100%; height: auto; display: block; margin: 18px 0 26px; }
+table { border-collapse: collapse; width: 100%; max-width: 900px; }
+th, td { border: 1px solid #d8c9b1; padding: 8px 10px; text-align: left; }
+th { background: #efe1c8; }
+.note { background: #f7f4ee; border-left: 4px solid #b35a1f; padding: 12px 14px; margin: 12px 0 20px; }
+</style></head><body>
+<h1>Ultimate Percival: test CMSE histogram across 100 seeds</h1>
+<div class='note'>Validation-MSE tuning only. Each facet uses the 100 selected test-CMSE values for one solver. The dashed vertical line marks that solver's mean test CMSE.</div>
+<img src='ultimate_percival_3method_test_cmse_histogram_seed20260328.png' alt='Histogram of test CMSE across seeds'>
+<h2>Summary</h2>
+<table><thead><tr><th>Method</th><th>Mean test CMSE</th><th>SD</th><th>Min</th><th>Max</th></tr></thead><tbody>
+<tr><td>MRCE</td><td>0.0255678</td><td>0.0187214</td><td>0.00604499</td><td>0.0618854</td></tr>
+<tr><td>Legacy_PG</td><td>0.0206645</td><td>0.00122461</td><td>0.0187412</td><td>0.0299289</td></tr>
+<tr><td>Aggressive_PG</td><td>0.0206645</td><td>0.00122461</td><td>0.0187412</td><td>0.0299289</td></tr>
+</tbody></table>
+</body></html>

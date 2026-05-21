@@ -1,0 +1,10 @@
+"method","metric","png_path","selected_lambda_primary","selected_lambda_omega","selected_count","selected_rate"
+"MRCE","validation_mse","ultimate_percival_3method_heatmap_validation_mse_mrce.png",0.0267505602830659,0.0228278098151327,21,0.21
+"MRCE","test_mse","ultimate_percival_3method_heatmap_test_mse_mrce.png",0.0267505602830659,0.0228278098151327,21,0.21
+"MRCE","fit_elapsed_time_sec","ultimate_percival_3method_heatmap_fit_elapsed_time_sec_mrce.png",0.0267505602830659,0.0228278098151327,21,0.21
+"Legacy_PG","validation_mse","ultimate_percival_3method_heatmap_validation_mse_legacy_pg.png",8.45926991801268e-05,3.60939365044832e-05,10,0.1
+"Legacy_PG","test_mse","ultimate_percival_3method_heatmap_test_mse_legacy_pg.png",8.45926991801268e-05,3.60939365044832e-05,10,0.1
+"Legacy_PG","fit_elapsed_time_sec","ultimate_percival_3method_heatmap_fit_elapsed_time_sec_legacy_pg.png",8.45926991801268e-05,3.60939365044832e-05,10,0.1
+"Aggressive_PG","validation_mse","ultimate_percival_3method_heatmap_validation_mse_aggressive_pg.png",8.45926991801268e-05,3.60939365044832e-05,10,0.1
+"Aggressive_PG","test_mse","ultimate_percival_3method_heatmap_test_mse_aggressive_pg.png",8.45926991801268e-05,3.60939365044832e-05,10,0.1
+"Aggressive_PG","fit_elapsed_time_sec","ultimate_percival_3method_heatmap_fit_elapsed_time_sec_aggressive_pg.png",8.45926991801268e-05,3.60939365044832e-05,10,0.1

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8' />
+  <title>Ultimate Percival Holdout Tuning Comparison</title>
+  <style>
+    body { font-family: Georgia, 'Times New Roman', serif; margin: 28px; color: #222; background: #f7f2ea; line-height: 1.45; }
+    main { max-width: 1100px; margin: 0 auto; }
+    .card { background: #fffdfa; border: 1px solid #d9cfbf; padding: 18px 20px; margin: 18px 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+    th, td { border: 1px solid #d8d1c4; padding: 7px 8px; text-align: left; vertical-align: top; }
+    th { background: #efe5d6; }
+    code { background: #efe8df; padding: 1px 4px; border-radius: 3px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Ultimate Percival: holdout tuning-rule comparison</h1>
+  <div class='card'>
+    <p>This report compares three penalty-selection rules on the existing <code>100</code> deterministic real-data splits.</p>
+    <p>Validation uses the current holdout split only, not K-fold CV. All models are tuned on validation only, and the final comparison metric in this report is test MSE.</p>
+  </div>
+  <section class='card'><h2>Summary Table</h2>
+<table><thead><tr><th>method</th><th>tuning_rule</th><th>runs_completed</th><th>validation.score.mean..sd.</th><th>test.MSE.mean..sd.</th></tr></thead><tbody><tr><td>MRCE</td><td>Original MSE</td><td>100</td><td>0.057189 (0.001722)</td><td>0.057271 (0.001710)</td></tr><tr><td>MRCE</td><td>Gaussian NLL</td><td>100</td><td>-421.991328 (6.924669)</td><td>0.057277 (0.001705)</td></tr><tr><td>MRCE</td><td>Gaussian NLL (no logdet)</td><td>100</td><td>64.162095 (3.375289)</td><td>0.069469 (0.002129)</td></tr><tr><td>Legacy_PG</td><td>Original MSE</td><td>100</td><td>0.057227 (0.001701)</td><td>0.057354 (0.001657)</td></tr><tr><td>Legacy_PG</td><td>Gaussian NLL</td><td>100</td><td>-333.002798 (1.508027)</td><td>0.057425 (0.001686)</td></tr><tr><td>Legacy_PG</td><td>Gaussian NLL (no logdet)</td><td>100</td><td>55.597433 (2.349464)</td><td>0.057422 (0.001674)</td></tr><tr><td>Aggressive_PG</td><td>Original MSE</td><td>100</td><td>0.057227 (0.001701)</td><td>0.057354 (0.001657)</td></tr><tr><td>Aggressive_PG</td><td>Gaussian NLL</td><td>100</td><td>-333.002798 (1.508027)</td><td>0.057425 (0.001686)</td></tr><tr><td>Aggressive_PG</td><td>Gaussian NLL (no logdet)</td><td>100</td><td>55.597433 (2.349464)</td><td>0.057422 (0.001674)</td></tr></tbody></table>
+  </section>
+</main>
+</body>
+</html>

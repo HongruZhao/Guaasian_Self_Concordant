@@ -1,0 +1,10 @@
+"method","tuning_rule","tuning_rule_label","validation_score_name","runs_completed","mean_validation_score_star","sd_validation_score_star","mean_test_mse","sd_test_mse"
+"MRCE","validation_mse","Original MSE","Validation MSE",100,0.057189486963265,0.00172235264917373,0.0572706869231362,0.0017103216565294
+"MRCE","validation_nll","Gaussian NLL","Gaussian NLL",100,-421.991328260016,6.92466855078824,0.0572771034577983,0.00170470776073152
+"MRCE","validation_nll_no_logdet","Gaussian NLL (no logdet)","Gaussian NLL (no logdet)",100,64.1620945075601,3.37528891035273,0.0694694847862032,0.00212907910604306
+"Legacy_PG","validation_mse","Original MSE","Validation MSE",100,0.0572270336545501,0.00170077969602587,0.0573541725287963,0.00165745071492473
+"Legacy_PG","validation_nll","Gaussian NLL","Gaussian NLL",100,-333.002798238141,1.50802656222745,0.0574254720859458,0.00168578049448021
+"Legacy_PG","validation_nll_no_logdet","Gaussian NLL (no logdet)","Gaussian NLL (no logdet)",100,55.597432920606,2.34946361634089,0.0574222456451537,0.0016740878415482
+"Aggressive_PG","validation_mse","Original MSE","Validation MSE",100,0.0572270336545501,0.00170077969602587,0.0573541725287963,0.00165745071492473
+"Aggressive_PG","validation_nll","Gaussian NLL","Gaussian NLL",100,-333.002798238141,1.50802656222745,0.0574254720859458,0.00168578049448021
+"Aggressive_PG","validation_nll_no_logdet","Gaussian NLL (no logdet)","Gaussian NLL (no logdet)",100,55.597432920606,2.34946361634089,0.0574222456451537,0.0016740878415482

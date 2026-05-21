@@ -1,0 +1,3 @@
+Use the markdown file `ultimate_percival_3method_paper_settings_seed20260328.md` and the concise report `ultimate_percival_3method_report_seed20260328.html` to draft the real-data analysis section in LaTeX.
+Please preserve the exact computation setting: 100 deterministic 5/5/5 splits, validation-MSE-only tuning, test MSE and test CMSE reporting, and seed-390640 paper figures.
+Use the PNG file names exactly as listed in the markdown file, and verify the formulas for MSE and CMSE from that markdown before writing.
