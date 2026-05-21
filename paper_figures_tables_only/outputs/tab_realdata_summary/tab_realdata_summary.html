@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8' />
+  <title>tab:realdata_summary</title>
+  <style>
+    body { font-family: Georgia, 'Times New Roman', serif; margin: 28px; color: #222; }
+    table { border-collapse: collapse; width: 100%; max-width: 1100px; }
+    th, td { border: 1px solid #d8d1c4; padding: 8px 10px; text-align: left; }
+    th { background: #efe5d6; }
+  </style>
+</head>
+<body>
+  <h1>tab:realdata_summary</h1>
+  <p>This table is built only from the canonical 100-replica real-data aggregate CSV used for the paper.</p>
+  <table><thead><tr><th>Method</th><th>Validation.MSE</th><th>Test.MSE</th><th>Test.CMSE</th><th>Elapsed.time..sec.</th></tr></thead><tbody><tr><td>MRCE</td><td>0.057189 (0.001722)</td><td>0.057271 (0.001710)</td><td>0.025568 (0.018721)</td><td>1101.681</td></tr><tr><td>Legacy_PG</td><td>0.057227 (0.001701)</td><td>0.057354 (0.001657)</td><td>0.020665 (0.001225)</td><td>3.994</td></tr><tr><td>Aggressive_PG</td><td>0.057227 (0.001701)</td><td>0.057354 (0.001657)</td><td>0.020665 (0.001225)</td><td>3.978</td></tr></tbody></table>
+</body>
+</html>
